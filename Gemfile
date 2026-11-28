@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-gem 'httparty', '0.24.3'
+gem 'httparty', '0.25.0'
 gem 'dotenv', '3.2.0'
 gem 'nokogiri', '1.19.7'
 gem 'rubyzip', '3.7.0'
